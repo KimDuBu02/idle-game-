@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap');
+:root {font-family:'Nunito','Noto Sans KR',system-ui,sans-serif;color:#50483d;background:#f9f6f0;font-synthesis:none;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased} *{box-sizing:border-box} body{margin:0;min-width:320px} button{font:inherit;cursor:pointer}button:focus-visible{outline:3px solid #83ad9a;outline-offset:3px}.app-shell{min-height:100vh;background:radial-gradient(circle at 10% 30%,#f7ebda,transparent 35%),radial-gradient(circle at 85% 10%,#eef4e9,transparent 32%),#faf7f1}.topbar{max-width:1040px;margin:auto;min-height:86px;display:flex;justify-content:space-between;align-items:center;padding:16px 26px;gap:16px}.brand{font-size:22px;font-weight:800;letter-spacing:-.7px}.brand-dot{color:#d58b99;font-size:26px}.edition{margin-left:10px;font-size:12px;font-weight:500;color:#9c927e;white-space:nowrap}.currency{background:#fff;border:1px solid #eee4d8;padding:11px 18px;border-radius:30px;box-shadow:0 5px 18px #8b746016;color:#c49c55;white-space:nowrap}.currency strong{color:#5d5043}.currency span{font-size:12px;color:#938678}.content{max-width:780px;margin:0 auto;padding:4px 18px 28px}.game-card{background:#fffdfa;border:1px solid #e9dfd2;border-radius:30px;overflow:hidden;box-shadow:0 18px 55px #77654a17;min-height:610px}.scene-heading{text-align:center;padding:30px 18px 17px}.eyebrow{color:#98a992;font-size:11px;letter-spacing:3px;font-weight:800}.scene-heading h1,.secondary-panel h1{font-size:25px;letter-spacing:-1px;margin:9px 0}.scene-heading p,.secondary-panel>p{margin:0;color:#9b9185;font-size:13px}.scene{height:290px;margin:8px 28px 0;position:relative;border-radius:24px;background:linear-gradient(#f5f7ef 0%,#f6f3e8 78%,#e9efdc 78%);overflow:hidden}.cloud{position:absolute;background:#fff;opacity:.75;border-radius:50%;width:75px;height:20px;top:60px;left:15%}.cloud:before,.cloud:after{content:'';position:absolute;border-radius:50%;background:#fff;width:42px;height:37px;bottom:4px;left:12px}.cloud:after{left:32px;width:32px;height:29px}.cloud-two{left:auto;right:12%;top:42px;transform:scale(.7)}.scene-ground{position:absolute;left:0;right:0;bottom:0;height:18%;background:#dfeaca}.plant{position:absolute;z-index:2;font-size:36px;color:#f1bfc4;bottom:23px;left:11%}.plant-right{left:auto;right:10%;font-size:33px;color:#e9bf75}.creature-wrap{position:absolute;z-index:3;width:280px;max-width:70%;bottom:5px;left:50%;transform:translateX(-50%);animation:bob 3s ease-in-out infinite}.creature{display:block;width:100%}.creature-happy{animation:happy .45s ease-in-out}.friend-summary{display:flex;gap:12px;justify-content:space-between;align-items:center;padding:26px 38px 12px}.tag{font-size:11px;font-weight:700;color:#a4937f;background:#f7efe3;border-radius:10px;padding:5px 10px}.friend-summary h2{margin:12px 0 7px;font-size:24px}.level{font-size:12px;color:#b5a591}.friend-summary p{color:#a59b8e;font-size:13px;margin:0;min-height:22px}.affection{width:170px;flex-shrink:0;color:#b08487;font-size:12px}.meter{margin-top:8px;background:#f7e9e9;border-radius:30px;height:9px;overflow:hidden}.meter div{height:100%;background:#e8adbb;border-radius:30px;transition:width .3s}.actions{display:flex;gap:12px;padding:20px 38px 30px}.actions button{border:0;background:#e6eee0;color:#56715b;font-weight:700;padding:14px 20px;border-radius:14px;flex:1}.actions button:nth-child(2){background:#f7e9df;color:#997b66}.actions small{font-size:12px}.actions button:hover,.shop-product button:hover{filter:brightness(.97)}.bottom-nav{display:flex;gap:8px;justify-content:space-around;max-width:600px;margin:18px auto 0;padding:8px;border-radius:20px;background:#fffdfa;border:1px solid #e9dfd2;box-shadow:0 8px 24px #77654a11}.bottom-nav button{display:flex;flex-direction:column;align-items:center;gap:3px;flex:1;border:0;background:transparent;border-radius:13px;padding:8px 12px;color:#aa9d8e;font-size:12px;font-weight:700}.bottom-nav button span{font-size:23px;line-height:1.3}.bottom-nav button.active{background:#edf3e7;color:#617966}footer{text-align:center;font-size:11px;color:#b5aa9d;margin-top:24px}.secondary-panel{padding:38px;min-height:590px}.secondary-panel h1{font-size:27px}.entry-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin-top:33px}.entry{display:flex;align-items:center;flex-direction:column;gap:8px;background:#f8f4ec;border:1px solid #efe7dc;padding:22px 12px;border-radius:18px}.entry-icon{font-size:52px}.entry strong{font-size:15px}.entry span{font-size:12px;color:#a39a8e}.entry.unknown{background:#f2f1ed;color:#b2ada5}.helper{margin-top:28px!important;line-height:1.7}.shop-product{display:flex;align-items:center;gap:18px;background:#f8f4ec;border-radius:17px;margin-top:34px;padding:20px}.product-icon{font-size:46px}.shop-product div{flex:1}.shop-product div p{color:#a59b8e;font-size:12px}.shop-product button{border:0;background:#dcebd8;border-radius:12px;padding:12px 18px;color:#55735a;font-weight:800}@keyframes bob{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(-6px)}}@keyframes happy{50%{transform:scale(1.04) rotate(-3deg)}}@media(max-width:600px){.topbar{padding:16px}.edition{display:none}.brand{font-size:19px}.content{padding:0 10px 20px}.game-card{border-radius:24px;min-height:610px}.scene-heading h1{font-size:20px}.scene{margin:6px 14px 0;height:295px}.friend-summary{padding:20px 20px 8px;align-items:stretch;flex-direction:column}.affection{width:100%}.actions{padding:18px 20px 24px}.actions button{padding:13px 10px;font-size:13px}.secondary-panel{padding:25px 18px}.entry-grid{gap:8px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* v0.2: 데이지의 하트 효과 */
+.daisy-heart {
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: daisy-heart-float 1.5s ease-out forwards;
+}
+.heart-1 { animation-delay: 0s; }
+.heart-2 { animation-delay: .2s; }
+.heart-3 { animation-delay: .4s; }
+@keyframes daisy-heart-float {
+  0% { opacity: 0; transform: translateY(10px) scale(.5); }
+  25% { opacity: 1; transform: translateY(0) scale(1); }
+  70% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(-35px) scale(1.15); }
+}
+
+/* v0.2: 모드 전환 버튼과 헤더 */
+.topbar-controls { display: flex; align-items: center; gap: 10px; }
+.theme-toggle {
+  flex: 0 0 auto;
+  min-width: 44px;
+  min-height: 44px;
+  border: 1px solid #e9dfd2;
+  background: #fffdfa;
+  border-radius: 14px;
+  font-size: 21px;
+  color: #50483d;
+  box-shadow: 0 5px 18px #8b746016;
+}
+.theme-toggle:hover { filter: brightness(.97); }
+
+/* 밤의 정원: 전체 화면에서 일관된 대비 유지 */
+:root[data-theme="dark"] { color-scheme: dark; color: #f2eee7; background: #19242c; }
+[data-theme="dark"] body { background: #19242c; color: #f2eee7; }
+[data-theme="dark"] .app-shell { background: radial-gradient(circle at 12% 30%, #283c43, transparent 35%), radial-gradient(circle at 88% 12%, #25383d, transparent 33%), #19242c; color: #f2eee7; }
+[data-theme="dark"] .brand, [data-theme="dark"] .friend-summary h2, [data-theme="dark"] .secondary-panel h1 { color: #f5f0e9; }
+[data-theme="dark"] .edition, [data-theme="dark"] footer { color: #b5c2c1; }
+[data-theme="dark"] .currency, [data-theme="dark"] .theme-toggle { background: #30414a; border-color: #4b5e67; color: #e5c991; }
+[data-theme="dark"] .currency strong, [data-theme="dark"] .currency span { color: #f1e8d7; }
+[data-theme="dark"] .game-card, [data-theme="dark"] .bottom-nav { background: #263640; border-color: #41565f; color: #f2eee7; }
+[data-theme="dark"] .scene-heading h1 { color: #f6f0e6; }
+[data-theme="dark"] .scene-heading p, [data-theme="dark"] .secondary-panel > p, [data-theme="dark"] .friend-summary p, [data-theme="dark"] .shop-product p { color: #c6d0ce; }
+[data-theme="dark"] .eyebrow { color: #add0b7; }
+[data-theme="dark"] .scene { background: linear-gradient(#354b5c 0%, #435b5c 78%, #455e53 78%); }
+[data-theme="dark"] .scene-ground { background: #435e4f; }
+[data-theme="dark"] .cloud, [data-theme="dark"] .cloud::before, [data-theme="dark"] .cloud::after { background: #a5bdc3; opacity: .65; }
+[data-theme="dark"] .tag { background: #415159; color: #e4ded0; }
+[data-theme="dark"] .level { color: #b9c8bf; }
+[data-theme="dark"] .affection { color: #f0c2ca; }
+[data-theme="dark"] .meter { background: #4f4853; }
+[data-theme="dark"] .actions button { background: #3a5449; color: #e8f7e5; }
+[data-theme="dark"] .actions button:nth-child(2) { background: #574943; color: #ffeadb; }
+[data-theme="dark"] .bottom-nav button { color: #b8c6c4; }
+[data-theme="dark"] .bottom-nav button.active { background: #435a50; color: #f2faef; }
+[data-theme="dark"] .entry, [data-theme="dark"] .shop-product { background: #33454c; border-color: #50646a; color: #f3eee7; }
+[data-theme="dark"] .entry.unknown { background: #2d3c43; color: #c0cdcb; }
+[data-theme="dark"] .entry span { color: #c0cecb; }
+[data-theme="dark"] .shop-product button { background: #496b55; color: #f3fff1; }
+@media (max-width: 430px) {
+  .topbar { gap: 8px; }
+  .brand { font-size: 17px; }
+  .topbar-controls { gap: 6px; }
+  .currency { padding: 10px 11px; }
+  .currency span { display: none; }
+  .theme-toggle { min-width: 42px; min-height: 42px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .daisy-heart { animation: none; opacity: 1; }
+}
